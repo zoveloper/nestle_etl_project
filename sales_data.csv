@@ -1,0 +1,12 @@
+date,product,category,quantity,unit_price,region
+2023-01-01,Espresso,Beverage,100,2.50,North
+2023-01-01,Latte,Beverage,50,4.50,North
+2023-01-01,Cappuccino,Beverage,75,4.00,South
+2023-01-02,Espresso,Beverage,120,2.50,North
+2023-01-02,Latte,Beverage,60,4.50,South
+2023-01-02,Bagel,Food,30,3.00,North
+2023-01-03,Espresso,Beverage,90,2.50,East
+2023-01-03,Sandwich,Food,40,7.00,East
+2023-01-03,Latte,Beverage,55,4.50,West
+2023-01-04,Cappuccino,Beverage,80,4.00,West
+2023-01-04,Bagel,Food,25,3.00,South
